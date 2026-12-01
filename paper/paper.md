@@ -23,6 +23,11 @@ affiliations:
     index: 1
   - name: Pacific Northwest National Laboratory, USA
     index: 2
+reviewers:
+  - github: Zeitsperre
+    given-names: Trevor James
+    surname: Smith
+    orcid: 0000-0001-5393-8359
 date:
 bibliography: paper.bib
 
